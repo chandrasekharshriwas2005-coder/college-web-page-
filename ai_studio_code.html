@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anjaneya University | Raipur, Chhattisgarh - Empowering Knowledge</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Anjaneya University, Raipur: A premier higher education institution in Chhattisgarh offering Engineering, Management, Pharmacy, and Law. UGC Recognized.">
+    <meta name="keywords" content="Anjaneya University, Raipur University, Chhattisgarh Education, Admission 2024, UGC, NAAC">
+    
+    <!-- Tailwind CSS (CDN for Development) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Fonts: Poppins (Sans) & Merriweather (Serif) -->
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom Config for Brand Colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            blue: '#1e3a8a', /* Royal Blue */
+                            saffron: '#d97706', /* Terracotta/Saffron */
+                            light: '#f8fafc',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        serif: ['Merriweather', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Custom Ticker Animation */
+        .ticker-wrap {
+            width: 100%;
+            overflow: hidden;
+            background-color: #f3f4f6;
+            padding-left: 100%; 
+        }
+        .ticker-move {
+            display: inline-block;
+            white-space: nowrap;
+            padding-right: 100%;
+            animation: ticker 30s linear infinite;
+        }
+        @keyframes ticker {
+            0% { transform: translate3d(0, 0, 0); }
+            100% { transform: translate3d(-100%, 0, 0); }
+        }
+        /* Accessibility Focus Ring */
+        *:focus-visible {
+            outline: 3px solid #d97706;
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body class="font-serif text-gray-800 antialiased bg-brand-light">
+
+    <!-- SECTION A: Utility Top Bar (GIGW / Accessibility Compliant) -->
+    <div class="bg-brand-blue text-white text-xs py-2 border-b border-blue-800">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center">
+            
+            <!-- Left: Contact -->
+            <div class="flex space-x-4 mb-2 md:mb-0">
+                <a href="mailto:info@anjaneyauniversity.ac.in" class="hover:text-brand-saffron transition"><i class="fas fa-envelope mr-1"></i> info@anjaneyauniversity.ac.in</a>
+                <div class="space-x-2">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f hover:text-brand-saffron"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter hover:text-brand-saffron"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in hover:text-brand-saffron"></i></a>
+                </div>
+            </div>
+
+            <!-- Right: Accessibility & Tools -->
+            <div class="flex items-center space-x-6">
+                <!-- Accessibility Tools -->
+                <div class="flex items-center space-x-2 border-r border-blue-700 pr-4" role="group" aria-label="Text Resize">
+                    <span class="font-sans font-bold">Text:</span>
+                    <button onclick="resizeText(-1)" class="px-1 hover:text-brand-saffron font-bold" aria-label="Decrease Font Size">A-</button>
+                    <button onclick="resizeText(0)" class="px-1 hover:text-brand-saffron font-bold" aria-label="Reset Font Size">A</button>
+                    <button onclick="resizeText(1)" class="px-1 hover:text-brand-saffron font-bold" aria-label="Increase Font Size">A+</button>
+                    <button class="ml-2 hover:text-brand-saffron" aria-label="Screen Reader Access"><i class="fas fa-universal-access"></i></button>
+                </div>
+
+                <!-- Language Toggle -->
+                <div class="border-r border-blue-700 pr-4">
+                    <a href="#" class="font-sans hover:text-brand-saffron">English</a> / 
+                    <a href="#" class="font-sans hover:text-brand-saffron" lang="hi">हिंदी</a>
+                </div>
+
+                <!-- Logins -->
+                <div class="font-sans font-semibold space-x-3">
+                    <a href="#" class="hover:text-brand-saffron"><i class="fas fa-user-graduate"></i> Student</a>
+                    <a href="#" class="hover:text-brand-saffron"><i class="fas fa-chalkboard-teacher"></i> Faculty</a>
+                    <a href="#" class="hover:text-brand-saffron"><i class="fas fa-database"></i> ERP</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION B: Main Navigation (Sticky) -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            
+            <!-- Logo Area -->
+            <div class="flex items-center space-x-3">
+                <!-- Placeholder for Logo -->
+                <div class="w-12 h-12 bg-brand-blue rounded-full flex items-center justify-center text-white font-bold text-xl">AU</div>
+                <div>
+                    <h1 class="font-sans font-bold text-2xl text-brand-blue leading-none tracking-tight">ANJANEYA</h1>
+                    <span class="text-sm text-gray-600 font-sans tracking-widest uppercase">University, Raipur</span>
+                </div>
+            </div>
+
+            <!-- Navigation Menu -->
+            <nav class="hidden lg:flex space-x-8 font-sans font-medium text-gray-700 text-sm">
+                <a href="#" class="hover:text-brand-blue transition">About Us</a>
+                <a href="#" class="hover:text-brand-blue transition">Academics</a>
+                <a href="#" class="hover:text-brand-blue transition">Admissions</a>
+                <a href="#" class="hover:text-brand-blue transition">Research</a>
+                <a href="#" class="hover:text-brand-blue transition">Campus Life</a>
+                <!-- Mandatory Regulatory Tab -->
+                <a href="#" class="text-brand-saffron font-bold border border-brand-saffron px-3 py-1 rounded hover:bg-brand-saffron hover:text-white transition">Public Disclosure</a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button class="lg:hidden text-brand-blue text-2xl"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <!-- SECTION D: News Ticker (Placed above Hero for Urgent visibility) -->
+    <div class="bg-gray-100 border-b border-gray-200 py-2">
+        <div class="container mx-auto px-4 flex items-center">
+            <span class="bg-brand-saffron text-white text-xs font-bold px-2 py-1 rounded mr-3 animate-pulse">LATEST UPDATES</span>
+            <div class="ticker-wrap h-6 overflow-hidden">
+                <div class="ticker-move text-sm font-sans text-brand-blue">
+                    <span class="mr-8">📢 Admissions Open for B.Tech & MBA 2024-25. Apply Now!</span>
+                    <span class="mr-8">📢 UGC Notice: Anti-Ragging Affidavit is mandatory for all new students.</span>
+                    <span class="mr-8">📢 Exam Results for Pharmacy Semester IV Declared. Check Student Portal.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION C: Hero Section -->
+    <section class="relative h-[600px] flex items-center">
+        <!-- Background Image (Placeholder for Raipur Campus) -->
+        <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1562774053-701939374585?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');"></div>
+        
+        <!-- Gradient Overlay -->
+        <div class="absolute inset-0 bg-gradient-to-r from-brand-blue/90 via-brand-blue/70 to-transparent"></div>
+
+        <!-- Content -->
+        <div class="container mx-auto px-4 relative z-10 text-white">
+            <div class="max-w-2xl">
+                <h2 class="font-sans font-bold text-5xl mb-4 leading-tight">Empowering Chhattisgarh,<br>Enlightening the World.</h2>
+                <p class="text-lg mb-8 opacity-90 text-gray-200">
+                    Welcome to Anjaneya University. A blend of traditional Indian values and modern academic excellence right here in the heart of Raipur.
+                </p>
+                
+                <div class="flex space-x-4">
+                    <a href="#" class="bg-brand-saffron text-white font-sans font-bold py-3 px-8 rounded shadow-lg hover:bg-orange-700 transition transform hover:-translate-y-1">
+                        Admissions Open 2024-25 <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                    <a href="#" class="border-2 border-white text-white font-sans font-semibold py-3 px-8 rounded hover:bg-white hover:text-brand-blue transition">
+                        <i class="fas fa-download ml-2"></i> Download Brochure
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION E: Leadership & Trust -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+                <!-- Leadership -->
+                <div class="flex space-x-6">
+                    <div class="text-center">
+                        <div class="w-32 h-32 bg-gray-300 rounded-full mx-auto mb-3 overflow-hidden">
+                            <img src="https://via.placeholder.com/150" alt="Chancellor" class="object-cover w-full h-full">
+                        </div>
+                        <h4 class="font-sans font-bold text-brand-blue">Hon. Chancellor</h4>
+                        <p class="text-xs text-gray-500 italic">"Vision for Future"</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-32 h-32 bg-gray-300 rounded-full mx-auto mb-3 overflow-hidden">
+                            <img src="https://via.placeholder.com/150" alt="Vice Chancellor" class="object-cover w-full h-full">
+                        </div>
+                        <h4 class="font-sans font-bold text-brand-blue">Vice-Chancellor</h4>
+                        <p class="text-xs text-gray-500 italic">"Academic Excellence"</p>
+                    </div>
+                    <div class="flex-1 pl-6 border-l-2 border-gray-100">
+                        <h3 class="font-sans text-2xl font-bold mb-2">Leadership Message</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            "At Anjaneya University, we are committed to fostering an environment where innovation meets tradition. We aim to produce leaders who will contribute to the growth of Chhattisgarh and India."
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Accreditations -->
+                <div>
+                    <h3 class="font-sans text-center text-gray-500 uppercase tracking-widest text-sm mb-6">Accredited & Recognized By</h3>
+                    <div class="flex flex-wrap justify-center gap-6 opacity-80">
+                        <!-- Logos placeholders -->
+                        <div class="h-16 w-16 bg-gray-100 border flex items-center justify-center font-bold text-gray-400 rounded">UGC</div>
+                        <div class="h-16 w-16 bg-gray-100 border flex items-center justify-center font-bold text-gray-400 rounded">AICTE</div>
+                        <div class="h-16 w-16 bg-gray-100 border flex items-center justify-center font-bold text-gray-400 rounded">PCI</div>
+                        <div class="h-16 w-16 bg-gray-100 border flex items-center justify-center font-bold text-gray-400 rounded">BCI</div>
+                        <div class="h-16 w-16 bg-gray-100 border flex items-center justify-center font-bold text-gray-400 rounded">NAAC A+</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION F: Academic Grid -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="text-brand-saffron font-bold uppercase tracking-wide text-sm">Our Schools</span>
+                <h2 class="text-3xl font-sans font-bold text-brand-blue mt-2">Academic Excellence</h2>
+                <div class="w-16 h-1 bg-brand-saffron mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 group">
+                    <div class="h-48 bg-blue-100 relative overflow-hidden">
+                        <div class="absolute inset-0 bg-brand-blue opacity-0 group-hover:opacity-20 transition"></div>
+                        <!-- Icon/Image placeholder -->
+                        <i class="fas fa-microchip text-6xl text-brand-blue opacity-20 absolute -bottom-4 -right-4"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-sans font-bold text-xl mb-2 text-gray-800">School of Engineering</h3>
+                        <p class="text-gray-600 text-sm mb-4">Computer Science, Civil, Mechanical & AI.</p>
+                        <a href="#" class="text-brand-saffron font-bold text-sm uppercase group-hover:underline">Explore Programs &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 group">
+                    <div class="h-48 bg-orange-100 relative overflow-hidden">
+                        <i class="fas fa-chart-line text-6xl text-brand-saffron opacity-20 absolute -bottom-4 -right-4"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-sans font-bold text-xl mb-2 text-gray-800">School of Management</h3>
+                        <p class="text-gray-600 text-sm mb-4">MBA, BBA, Finance & HR Specializations.</p>
+                        <a href="#" class="text-brand-saffron font-bold text-sm uppercase group-hover:underline">Explore Programs &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 group">
+                    <div class="h-48 bg-green-100 relative overflow-hidden">
+                        <i class="fas fa-flask text-6xl text-green-600 opacity-20 absolute -bottom-4 -right-4"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-sans font-bold text-xl mb-2 text-gray-800">School of Pharmacy</h3>
+                        <p class="text-gray-600 text-sm mb-4">B.Pharm, D.Pharm & Research.</p>
+                        <a href="#" class="text-brand-saffron font-bold text-sm uppercase group-hover:underline">Explore Programs &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION G: Life at Anjaneya (Local Context) -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 pr-0 md:pr-12 mb-8 md:mb-0">
+                <span class="text-brand-saffron font-bold uppercase tracking-wide text-sm">Campus Life</span>
+                <h2 class="text-3xl font-sans font-bold text-brand-blue mt-2 mb-6">A Vibrant Ecosystem in Raipur</h2>
+                <p class="text-gray-600 mb-6 leading-relaxed">
+                    Our 50-acre lush green campus integrates modern infrastructure with the natural beauty of Chhattisgarh. 
+                    From the "Tribal Art & Culture Club" preserving local heritage to state-of-the-art incubation centers.
+                </p>
+                <ul class="space-y-3 font-sans text-gray-700">
+                    <li class="flex items-center"><i class="fas fa-leaf text-green-600 w-8"></i> Eco-friendly Green Campus</li>
+                    <li class="flex items-center"><i class="fas fa-wifi text-brand-blue w-8"></i> Smart Classrooms & Wi-Fi</li>
+                    <li class="flex items-center"><i class="fas fa-palette text-brand-saffron w-8"></i> Chhattisgarh Cultural Center</li>
+                </ul>
+            </div>
+            <div class="md:w-1/2">
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="h-48 bg-gray-200 rounded-lg"></div> <!-- Placeholder Img -->
+                    <div class="h-48 bg-gray-300 rounded-lg mt-8"></div> <!-- Placeholder Img Offset -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION H: Placements -->
+    <section class="py-12 bg-brand-blue text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-2xl font-sans font-bold mb-8">Placement Statistics 2023-24</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="p-4 border border-blue-700 rounded bg-blue-800">
+                    <div class="text-3xl font-bold text-brand-saffron mb-1">₹12 LPA</div>
+                    <div class="text-sm opacity-80">Highest Package</div>
+                </div>
+                <div class="p-4 border border-blue-700 rounded bg-blue-800">
+                    <div class="text-3xl font-bold text-white mb-1">₹4.5 LPA</div>
+                    <div class="text-sm opacity-80">Average Package</div>
+                </div>
+                <div class="p-4 border border-blue-700 rounded bg-blue-800">
+                    <div class="text-3xl font-bold text-white mb-1">150+</div>
+                    <div class="text-sm opacity-80">Recruiters</div>
+                </div>
+                <div class="p-4 border border-blue-700 rounded bg-blue-800">
+                    <div class="text-3xl font-bold text-white mb-1">92%</div>
+                    <div class="text-sm opacity-80">Placement Rate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: Regulatory & Footer Compliance (CRUCIAL) -->
+    <footer class="bg-gray-900 text-white pt-16 pb-6 border-t-4 border-brand-saffron">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                
+                <!-- Col 1: Contact -->
+                <div>
+                    <div class="flex items-center space-x-2 mb-6">
+                         <div class="w-8 h-8 bg-brand-saffron rounded-full flex items-center justify-center font-bold">AU</div>
+                         <h5 class="font-sans font-bold text-xl">ANJANEYA</h5>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-4 leading-relaxed">
+                        Anjaneya Knowledge City,<br>
+                        Vidhan Sabha Road, Raipur,<br>
+                        Chhattisgarh - 492001, India.
+                    </p>
+                    <p class="text-gray-400 text-sm"><i class="fas fa-phone mr-2"></i> +91-771-1234567</p>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div>
+                    <h5 class="font-sans font-bold text-lg mb-4 text-brand-saffron">Quick Links</h5>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Exam Results</a></li>
+                        <li><a href="#" class="hover:text-white transition">Academic Calendar</a></li>
+                        <li><a href="#" class="hover:text-white transition">Convocation</a></li>
+                        <li><a href="#" class="hover:text-white transition">Alumni Network</a></li>
+                        <li><a href="#" class="hover:text-white transition">Careers at Anjaneya</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Mandatory Compliance (UGC/Govt) -->
+                <div>
+                    <h5 class="font-sans font-bold text-lg mb-4 text-brand-saffron">Statutory Compliance</h5>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition flex items-center"><i class="fas fa-file-alt w-5"></i> Mandatory Disclosure</a></li>
+                        <li><a href="#" class="hover:text-white transition flex items-center"><i class="fas fa-ban w-5"></i> Anti-Ragging Affidavit</a></li>
+                        <li><a href="#" class="hover:text-white transition flex items-center"><i class="fas fa-info-circle w-5"></i> RTI (Right to Information)</a></li>
+                        <li><a href="#" class="hover:text-white transition flex items-center"><i class="fas fa-venus-mars w-5"></i> ICC (POSH Act)</a></li>
+                        <li><a href="#" class="hover:text-white transition flex items-center"><i class="fas fa-database w-5"></i> NAD / DigiLocker</a></li>
+                        <li><a href="#" class="hover:text-white transition flex items-center"><i class="fas fa-users w-5"></i> SC/ST/OBC Cell</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Maps/Legal -->
+                <div>
+                    <h5 class="font-sans font-bold text-lg mb-4 text-brand-saffron">Locate Us</h5>
+                    <div class="bg-gray-700 h-32 w-full rounded flex items-center justify-center text-gray-500 mb-4">
+                        <!-- Embed Google Maps Iframe Here -->
+                        <span>Google Maps Embed</span>
+                    </div>
+                    <div class="text-xs text-gray-500 space-x-2">
+                        <a href="#" class="hover:text-white">Privacy Policy</a> |
+                        <a href="#" class="hover:text-white">Terms of Use</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="border-t border-gray-800 pt-6 text-center md:text-left flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
+                <p>&copy; 2024 Anjaneya University, Raipur. All Rights Reserved.</p>
+                <p class="mt-2 md:mt-0">Designed strictly as per UGC & GIGW Guidelines.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Simple Script for Text Resizing (Accessibility) -->
+    <script>
+        let fontSize = 100;
+        function resizeText(multiplier) {
+            if (multiplier === 0) fontSize = 100;
+            else fontSize += (multiplier * 10);
+            
+            // Limit range
+            if (fontSize > 150) fontSize = 150;
+            if (fontSize < 80) fontSize = 80;
+
+            document.body.style.fontSize = fontSize + "%";
+        }
+    </script>
+</body>
+</html>
